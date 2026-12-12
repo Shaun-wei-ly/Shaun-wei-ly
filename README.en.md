@@ -29,6 +29,7 @@ Scientific visualization and code animation. The renderer contains no narrative 
 | [The Skipped Step · EP01](https://github.com/Shaun-wei-ly/the-skipped-step) | 8:20 | The brachistochrone problem: the 1696 public challenge to the formation of the calculus of variations |
 | [Studio PROOF-FILM](https://github.com/Shaun-wei-ly/studio-proof-film) | 6:51 | Full validation of a local animation pipeline: grammar, specification, storyboard, QC |
 | [Gravity](https://github.com/Shaun-wei-ly/film-gravity) | 1:57 | Short film rendered entirely by deterministic functions |
+| *One-Way Ticket* (Voyager) / *The Last Day of Galileo* | 3:00 each | Two documentary shorts; see [documentary-engine](https://github.com/Shaun-wei-ly/documentary-engine) Releases |
 | [1859–2026 Analysis](https://github.com/Shaun-wei-ly/1859-2026-analysis) | — | Frame-level measurement and structural analysis of an AI-produced documentary |
 
 ## In progress
