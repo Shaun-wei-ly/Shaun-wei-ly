@@ -33,6 +33,7 @@
 | [The Skipped Step · EP01](https://github.com/Shaun-wei-ly/the-skipped-step) | 8:20 | 最速降线问题：1696 年公开挑战至变分法的形成 |
 | [Studio PROOF-FILM](https://github.com/Shaun-wei-ly/studio-proof-film) | 6:51 | 一条本机动画产线的完整验证：语法、规范、分镜、质检 |
 | [引力](https://github.com/Shaun-wei-ly/film-gravity) | 1:57 | 纯函数渲染短片 |
+| 《单程票》旅行者 / 《伽利略号的最后一天》 | 3:00 ×2 | 两支纪录片短片，见 [documentary-engine](https://github.com/Shaun-wei-ly/documentary-engine) Releases |
 | [1859–2026 技术拆解](https://github.com/Shaun-wei-ly/1859-2026-analysis) | — | 一支 AI 纪录片的逐镜测量与结构分析 |
 
 ## 制作中
