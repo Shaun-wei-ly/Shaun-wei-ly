@@ -31,6 +31,13 @@ Scientific visualization and code animation. The renderer contains no narrative 
 | [Gravity](https://github.com/Shaun-wei-ly/film-gravity) | 1:57 | Short film rendered entirely by deterministic functions |
 | [1859–2026 Analysis](https://github.com/Shaun-wei-ly/1859-2026-analysis) | — | Frame-level measurement and structural analysis of an AI-produced documentary |
 
+## In progress
+
+| Project | Status |
+|---|---|
+| [Variational calculus](https://github.com/Shaun-wei-ly/variational-calculus) | Storyboard and derivation in progress |
+| [C-K theorem](https://github.com/Shaun-wei-ly/ck-theorem) | Derivation being organized |
+
 ## Method
 
 1. **Measurement before description.** Image quality is reported as metrics (frame difference, coverage, luma, variance), not as adjectives.
