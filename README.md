@@ -1,3 +1,7 @@
+中文 | [English](README.en.md)
+
+---
+
 # Shaun Wei
 
 物理与数学研究。以代码动画作为论文与数学结构的表达手段。
