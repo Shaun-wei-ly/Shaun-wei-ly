@@ -35,6 +35,13 @@
 | [引力](https://github.com/Shaun-wei-ly/film-gravity) | 1:57 | 纯函数渲染短片 |
 | [1859–2026 技术拆解](https://github.com/Shaun-wei-ly/1859-2026-analysis) | — | 一支 AI 纪录片的逐镜测量与结构分析 |
 
+## 制作中
+
+| 项目 | 状态 |
+|---|---|
+| [变分法](https://github.com/Shaun-wei-ly/variational-calculus) | 分镜与推导进行中 |
+| [C-K 定理](https://github.com/Shaun-wei-ly/ck-theorem) | 推导整理中 |
+
 ## 方法
 
 1. **量化优先**：画面质量以指标衡量（帧差、覆盖率、亮度、方差），不以观感描述代替测量。
